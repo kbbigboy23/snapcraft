@@ -42,7 +42,7 @@ dependencies = [
     "raven",
     "requests-toolbelt",
     "requests-unixsocket2",
-    "requests>=2.32.4",
+    "requests>=2.33.0",
     # setuptools >= 80.9 has a noisy warning about pkg_resources
     "setuptools>=69.0,<80.9.0",
     "simplejson",
